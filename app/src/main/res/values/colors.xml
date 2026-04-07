@@ -1,0 +1,17 @@
+<resources>
+
+    <color name="bg_main">#EEEDE7</color>
+
+    <color name="purple_primary">#7E3BB2</color>
+    <color name="purple_light">#9C5BD6</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_hint">#666666</color>
+
+    <color name="input_bg">#DCD6E5</color>
+    <color name="button_bg">#D9CDEA</color>
+
+</resources>
